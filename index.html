@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thar Cuisine| Menu and Information</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    
+    .hero { background: #1f4d46; color: #fff; text-align: center; padding: 72px 20px; border-bottom: 8px solid #e3a21a; }
+    .hero h1 { font-size: 2.6rem; margin: 0 0 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong class="logo">Thar Cuisine</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Home-style Pakistani food, cooked fresh</h1>
+      <p>Slow-cooked curries, charcoal grills and hot bread from the tandoor.</p>
+    </section>
+
+    <section id="about">
+      <h2>Our kitchen</h2>
+      <!-- Inline CSS demonstration -->
+      <p style="font-style: italic; color: #7a4a00;">Good food takes time, so we give it time.</p>
+      <p>Thar Cuisine is a family restaurant. We grind our spices in-house and prepare each dish in small batches.</p>
+    </section>
+
+    <section id="menu">
+      <h2>Menu</h2>
+      <div class="filters">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="grill" aria-pressed="false">Grill</button>
+        <button type="button" data-filter="curry" aria-pressed="false">Curry</button>
+        <button type="button" data-filter="dessert" aria-pressed="false">Dessert</button>
+      </div>
+      <ul class="menu">
+        <li data-type="grill"><h3>Chicken Tikka <span>Rs 550</span></h3><p>Yogurt-marinated leg piece grilled over charcoal.</p></li>
+        <li data-type="grill"><h3>Seekh Kebab <span>Rs 700</span></h3><p>Four minced beef skewers with green chilli and coriander.</p></li>
+        <li data-type="curry"><h3>Chicken Karahi <span>Rs 1,400</span></h3><p>Cooked to order with tomato, ginger and black pepper.</p></li>
+        <li data-type="curry"><h3>Daal Makhni <span>Rs 450</span></h3><p>Black lentils simmered slowly with butter and cream.</p></li>
+        <li data-type="dessert"><h3>Kheer <span>Rs 250</span></h3><p>Rice pudding with cardamom and pistachio.</p></li>
+        <li data-type="dessert"><h3>Gulab Jamun <span>Rs 220</span></h3><p>Warm milk dumplings in rose syrup.</p></li>
+      </ul>
+    </section>
+
+    <section id="visit">
+      <h2>Visit us</h2>
+      <p>12 Sample Street, Karachi<br>Open daily, 12 pm to 11 pm<br>Phone: 0315-24772224<br>Email:contactus@tharcuisine.pk</p>
+    </section>
+
+    <section id="contact">
+      <h2>Send us a message</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" type="text" autocomplete="name">
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="email">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <button type="submit">Send message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>&copy; 2026 Thar Cuisine. Student project by Dushant Vaswani.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

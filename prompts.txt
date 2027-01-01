@@ -1,0 +1,42 @@
+AI PROMPTS - Thar Cuisine Website 
+
+1. Brand identity
+"Act as a brand designer. Suggest a name, one-line tagline, tone of voice and
+3 colors for a family Pakistani restaurant in Karachi."
+
+- Name: Thar Cuisine
+- Tagline: Good food takes time.
+- Tone of voice: Warm, simple and welcoming
+- Colors:  green `#1f4d46`, saffron `#e3a21a`, off-white `#fbfaf7`
+
+2. Headings and body content
+"Write a hero headline (under 10 words), one supporting sentence and a
+40-word About section for Thar Cuisine. Use plain, warm language."
+
+- Headline: Home-style Pakistani food, cooked fresh
+- Supporting sentence: Slow-cooked curries, charcoal grills and hot bread from the tandoor.
+- About: Thar Cuisine is a family restaurant in Karachi. We grind our spices in-house, cook in small batches and serve bread hot from the tandoor. 
+Come hungry, bring your family and stay a while. There is always room for one more.
+
+3. Product descriptions
+"Write menu descriptions (under 12 words each) for Chicken Tikka, Seekh Kebab,
+Chicken Karahi, Daal Makhni, Kheer and Gulab Jamun, with sample prices in PKR."
+
+Product descriptions
+| Item | Description | Sample price |
+|---|---|---|
+| Chicken Tikka | Yogurt-marinated leg piece grilled over charcoal. | Rs 550 |
+| Seekh Kebab | Four minced beef skewers with green chilli and coriander. | Rs 700 |
+| Chicken Karahi | Cooked to order with tomato, ginger and black pepper. | Rs 1,400 |
+| Daal Makhni | Black lentils simmered slowly with butter and cream. | Rs 450 |
+| Kheer | Rice pudding with cardamom and pistachio. | Rs 250 |
+| Gulab Jamun | Warm milk dumplings in rose syrup. | Rs 220 |
+
+4. Contact details 
+"Create clearly fictional address, phone, email and opening hours for a
+student demo restaurant website.
+
+- Address: 12 Sample Street, Karachi
+- Phone: 0300-0000000
+- Email: hello@industable.example
+- Hours: Daily, 12 pm to 11 pm
